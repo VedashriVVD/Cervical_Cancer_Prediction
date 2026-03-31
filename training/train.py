@@ -58,7 +58,7 @@ def train():
     # Training Loop
     # ================================
     model.train()
-    epochs = 20
+    epochs = 100
 
     for epoch in range(epochs):
         progress = tqdm(dataloader, desc=f"Epoch {epoch+1}/{epochs}")
